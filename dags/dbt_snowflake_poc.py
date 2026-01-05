@@ -11,7 +11,7 @@ with DAG(
     dag_id="dbt_snowflake_poc",
     default_args=default_args,
     start_date=datetime(2024, 1, 1),
-    schedule_interval=None,
+    schedule=None,          # ✅ FIXED
     catchup=False,
     tags=["dbt", "snowflake", "poc"],
 ) as dag:
